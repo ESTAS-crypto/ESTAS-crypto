@@ -1,7 +1,7 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <div align="center">
 
-<a href="https://portofolio-evan-atharasya.vercel.app/">
+<a href="https://www.estas.my.id/">
   <img width="100%" alt="Evan Atharasya, Full-Stack Developer. Animated banner with a terminal, code card and tech stack chips." src="./header.svg" />
 </a>
 
@@ -10,7 +10,7 @@
 <a href="mailto:evanatharasya@gmail.com"><img alt="Email Evan" src="https://img.shields.io/badge/Email-Let's%20talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://linkedin.com/in/evanatharasya"><img alt="Evan on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://instagram.com/evanatharasya.x"><img alt="Evan on Instagram" src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://portofolio-evan-atharasya.vercel.app/"><img alt="Portfolio website" src="https://img.shields.io/badge/Portfolio-Visit-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.estas.my.id/"><img alt="Portfolio website" src="https://img.shields.io/badge/Portfolio-Visit-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 
 <br/><br/>
 
@@ -18,7 +18,7 @@
 
 <br/><br/>
 
-<a href="https://portofolio-evan-atharasya.vercel.app/"><img width="100%" alt="Live portfolio: dive into my work. An interactive ocean where every fish holds one project. Opens portofolio-evan-atharasya.vercel.app" src="./portfolio.svg" /></a>
+<a href="https://www.estas.my.id/"><img width="100%" alt="Live portfolio: dive into my work. An interactive ocean where every fish holds one project. Opens portofolio-evan-atharasya.vercel.app" src="./portfolio.svg" /></a>
 
 </div>
 
